@@ -1,0 +1,8 @@
+{
+  "status": "offline_validated",
+  "checks": [
+    { "name": "manifest_schema_and_cross_refs", "status": "pass", "scope": "offline" },
+    { "name": "audio_cue_sheet_validation", "status": "pass", "scope": "offline" },
+    { "name": "studio_scene_capture", "status": "pending", "scope": "requires_live_studio" }
+  ]
+}

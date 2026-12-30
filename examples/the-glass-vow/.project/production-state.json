@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "project_title": "The Glass Vow",
+  "updated_at": "2026-12-30T12:00:00+00:00",
+  "mcp_snapshot": { "connected": false, "studio_id": null, "tools": [] },
+  "stages": {
+    "brief": { "status": "completed", "updated_at": "2026-12-30T12:00:00+00:00", "evidence": "project.json created", "notes": null },
+    "story": { "status": "completed", "updated_at": "2026-12-30T12:00:00+00:00", "evidence": "scene-manifest.json & continuity-ledger.json validated", "notes": null },
+    "characters": { "status": "pending", "updated_at": null, "evidence": null, "notes": "Requires live Roblox Studio MCP" },
+    "environments": { "status": "pending", "updated_at": null, "evidence": null, "notes": "Requires live Roblox Studio MCP" },
+    "animation": { "status": "pending", "updated_at": null, "evidence": null, "notes": null },
+    "camera": { "status": "pending", "updated_at": null, "evidence": null, "notes": null },
+    "vfx": { "status": "pending", "updated_at": null, "evidence": null, "notes": null },
+    "audio": { "status": "completed", "updated_at": "2026-12-30T12:00:00+00:00", "evidence": "cue_sheet.py validate passed (no audio WAVs attached yet)", "notes": null },
+    "capture": { "status": "pending", "updated_at": null, "evidence": null, "notes": null },
+    "post_production": { "status": "pending", "updated_at": null, "evidence": null, "notes": null },
+    "qa": { "status": "pending", "updated_at": null, "evidence": null, "notes": null },
+    "delivery": { "status": "pending", "updated_at": null, "evidence": null, "notes": null }
+  },
+  "verified_assets": []
+}

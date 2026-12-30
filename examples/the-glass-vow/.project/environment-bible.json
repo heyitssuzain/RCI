@@ -1,0 +1,14 @@
+{
+  "environments": [
+    {
+      "environment_id": "medieval_wedding_hall",
+      "lighting_preset": "cathedral_wedding_warm",
+      "notes": "Stained-glass nave, red carpet center aisle, white floral stands, warm late-afternoon shafts."
+    },
+    {
+      "environment_id": "moonlit_courtyard",
+      "lighting_preset": "moonlit_gothic",
+      "notes": "Stone archway exit, wrought-iron gate, cool silver rim lighting."
+    }
+  ]
+}

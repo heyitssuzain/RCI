@@ -1,0 +1,25 @@
+{
+  "scenes": [
+    {
+      "scene_id": "Scene_01",
+      "location_id": "medieval_wedding_hall",
+      "duration": 18.0,
+      "cast": ["Male_02", "Female_02"],
+      "objective": "Establish tension and the dropped silver signet ring hook."
+    },
+    {
+      "scene_id": "Scene_02",
+      "location_id": "medieval_wedding_hall",
+      "duration": 24.0,
+      "cast": ["Male_02", "Female_02"],
+      "objective": "Dialogue exchange where Female_02 returns the ring and forces honesty."
+    },
+    {
+      "scene_id": "Scene_03",
+      "location_id": "moonlit_courtyard",
+      "duration": 18.0,
+      "cast": ["Male_02", "Female_02", "Male_01"],
+      "objective": "Male_01 arrives in the courtyard and drops a quiet contradiction."
+    }
+  ]
+}

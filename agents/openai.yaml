@@ -1,0 +1,23 @@
+interface:
+  display_name: "Roblox Cinematic Intelligence (RCI)"
+  short_description: "Autonomous Roblox Studio MCP cinematic production skill for 9:16 Shorts and 16:9 films."
+  brand_color: "#111827"
+  default_prompt: "Use $roblox-cinematic-intelligence to plan, build, animate, record, edit, and verify a cinematic Roblox story in Roblox Studio."
+dependencies:
+  required:
+    - name: "roblox-studio-mcp"
+      kind: "mcp"
+      description: "Built-in Roblox Studio MCP server for inspecting, scripting, building, animating, and capturing scenes."
+  optional:
+    - name: "ffmpeg"
+      kind: "cli"
+      description: "FFmpeg 6+ for automated trimming, audio mixing, subtitles, and 9:16/16:9 export verification."
+    - name: "obs-studio"
+      kind: "app"
+      description: "OBS Studio for high-bitrate 60fps master viewport capture."
+    - name: "audacity"
+      kind: "app"
+      description: "Audacity for optional manual noise reduction, EQ, and loudness polishing."
+    - name: "python3"
+      kind: "cli"
+      description: "Python 3.10+ (stdlib only) for manifest validation, cue-sheet timing, subtitles, and FFmpeg orchestration."

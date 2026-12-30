@@ -1,0 +1,63 @@
+{
+  "title": "The Glass Vow",
+  "duration": 60.0,
+  "formats": ["9:16", "16:9"],
+  "environment": "medieval_wedding_hall",
+  "lighting_preset": "cathedral_wedding_warm",
+  "scenes": [
+    {
+      "scene_id": "Scene_01",
+      "location_id": "medieval_wedding_hall",
+      "duration": 18.0,
+      "cast": ["Male_02", "Female_02"],
+      "summary": "Hook at the cathedral doors; Male_02 hesitates in warm stained-glass light before seeing Female_02."
+    },
+    {
+      "scene_id": "Scene_02",
+      "location_id": "medieval_wedding_hall",
+      "duration": 24.0,
+      "cast": ["Male_02", "Female_02"],
+      "summary": "Red-carpet dialogue exchange and emotional realization."
+    },
+    {
+      "scene_id": "Scene_03",
+      "location_id": "moonlit_courtyard",
+      "duration": 18.0,
+      "cast": ["Male_02", "Female_02", "Male_01"],
+      "summary": "Unexpected interruption by Male_01 in moonlit gothic courtyard; cliffhanger ending."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "SH_001",
+      "scene_id": "Scene_01",
+      "shot_type": "establishing",
+      "movement": "dolly_in",
+      "duration": 3.0,
+      "subject": "medieval_wedding_hall",
+      "vertical_9x16": { "fov": 50, "camera_position": [0, 8, 28], "camera_target": [0, 5, 0] },
+      "horizontal_16x9": { "fov": 62, "camera_position": [0, 9, 36], "camera_target": [0, 5, 0] }
+    },
+    {
+      "shot_id": "SH_002",
+      "scene_id": "Scene_01",
+      "shot_type": "close_up",
+      "movement": "slow_push_in",
+      "duration": 3.5,
+      "subject": "Male_02",
+      "vertical_9x16": { "fov": 32, "camera_position": [0.8, 5.2, 5.2], "camera_target": [0, 4.9, 0] },
+      "horizontal_16x9": { "fov": 36, "camera_position": [1.4, 5.2, 6.2], "camera_target": [0, 4.9, 0] }
+    }
+  ],
+  "audio_cue_sheet": {
+    "scene": "The Glass Vow",
+    "duration": 60.0,
+    "cues": [
+      { "id": "amb_01", "layer": "ambience", "start": 0.0, "end": 42.0, "description": "Cathedral reverb bed" },
+      { "id": "sfx_01", "layer": "sfx", "start": 1.8, "end": 3.4, "description": "Slow footsteps on marble" },
+      { "id": "mus_01", "layer": "music", "start": 3.0, "end": 58.0, "description": "Romantic piano building to strings" },
+      { "id": "dlg_01", "layer": "dialogue", "start": 4.2, "end": 7.1, "character_id": "Male_02", "voice_profile_id": "voice_male_02_calm_measured", "text": "I really thought you wouldn't show up." },
+      { "id": "dlg_02", "layer": "dialogue", "start": 7.8, "end": 10.6, "character_id": "Female_02", "voice_profile_id": "voice_female_02_poised_soft", "text": "You left your ring on the stairs. Someone had to return it." }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0.0",
+  "title": "The Glass Vow",
+  "formats": ["9:16", "16:9"],
+  "target_duration_seconds": 60.0,
+  "fps": 60,
+  "audience": "US Gen-Z",
+  "created_at": "2026-12-30T12:00:00+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "characters": [
+    {
+      "character_id": "Male_02",
+      "archetype": "White-Haired Center Character",
+      "rig_type": "R15+",
+      "base_outfit_id": "white_gothic_school_uniform",
+      "voice_profile_id": "voice_male_02_calm_measured"
+    },
+    {
+      "character_id": "Female_02",
+      "archetype": "White-Haired Gothic Center Girl",
+      "rig_type": "R15+",
+      "base_outfit_id": "white_gothic_formal_trousers",
+      "voice_profile_id": "voice_female_02_poised_soft"
+    },
+    {
+      "character_id": "Male_01",
+      "archetype": "Black Gothic Introvert",
+      "rig_type": "R15+",
+      "base_outfit_id": "black_gothic_streetwear_striped",
+      "voice_profile_id": "voice_male_01_low_reserved"
+    }
+  ]
+}

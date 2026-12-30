@@ -1,0 +1,12 @@
+{
+  "scene": "The Glass Vow",
+  "duration": 60.0,
+  "cues": [
+    { "id": "amb_01", "layer": "ambience", "start": 0.0, "end": 42.0, "description": "Cathedral reverb bed" },
+    { "id": "sfx_01", "layer": "sfx", "start": 1.8, "end": 3.4, "description": "Slow footsteps on marble" },
+    { "id": "mus_01", "layer": "music", "start": 3.0, "end": 58.0, "description": "Romantic piano building to strings" },
+    { "id": "dlg_01", "layer": "dialogue", "start": 4.2, "end": 7.1, "character_id": "Male_02", "voice_profile_id": "voice_male_02_calm_measured", "text": "I really thought you wouldn't show up." },
+    { "id": "dlg_02", "layer": "dialogue", "start": 7.8, "end": 10.6, "character_id": "Female_02", "voice_profile_id": "voice_female_02_poised_soft", "text": "You left your ring on the stairs. Someone had to return it." },
+    { "id": "dlg_03", "layer": "dialogue", "start": 44.0, "end": 47.2, "character_id": "Male_01", "voice_profile_id": "voice_male_01_low_reserved", "text": "He didn't drop it. He left it there for you." }
+  ]
+}

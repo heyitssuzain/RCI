@@ -1,0 +1,34 @@
+{
+  "shots": [
+    {
+      "shot_id": "SH_001",
+      "scene_id": "Scene_01",
+      "shot_type": "establishing",
+      "movement": "dolly_in",
+      "duration": 3.0,
+      "subject": "medieval_wedding_hall",
+      "vertical_9x16": { "fov": 48, "camera_position": [0, 8, 28], "camera_target": [0, 5, 0] },
+      "horizontal_16x9": { "fov": 62, "camera_position": [0, 9, 36], "camera_target": [0, 5, 0] }
+    },
+    {
+      "shot_id": "SH_002",
+      "scene_id": "Scene_01",
+      "shot_type": "close_up",
+      "movement": "slow_push_in",
+      "duration": 3.5,
+      "subject": "Male_02",
+      "vertical_9x16": { "fov": 32, "camera_position": [0.8, 5.2, 5.2], "camera_target": [0, 4.9, 0] },
+      "horizontal_16x9": { "fov": 36, "camera_position": [1.4, 5.2, 6.2], "camera_target": [0, 4.9, 0] }
+    },
+    {
+      "shot_id": "SH_003",
+      "scene_id": "Scene_02",
+      "shot_type": "over_the_shoulder",
+      "movement": "static_hold",
+      "duration": 4.0,
+      "subject": "Female_02",
+      "vertical_9x16": { "fov": 36, "camera_position": [-1.2, 5.1, 4.8], "camera_target": [0.2, 4.9, 0] },
+      "horizontal_16x9": { "fov": 42, "camera_position": [-1.8, 5.1, 6.0], "camera_target": [0.2, 4.9, 0] }
+    }
+  ]
+}

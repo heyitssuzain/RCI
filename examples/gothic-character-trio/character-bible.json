@@ -1,0 +1,35 @@
+{
+  "cast_collection": "gothic-character-trio",
+  "characters": [
+    {
+      "character_id": "Male_01",
+      "archetype": "Black Gothic Introvert",
+      "rig_type": "R15+",
+      "hair": "jet-black thick messy layered, long irregular bangs, asymmetric volume",
+      "face": "narrow sleepy dark grey anime eyes, neutral serious expression",
+      "accessories": ["black over-ear headphones (white/silver symbol)", "small star hair clip", "silver chain necklace", "dark decorative belt"],
+      "base_outfit_id": "black_gothic_streetwear_striped",
+      "voice_profile_id": "voice_male_01_low_reserved"
+    },
+    {
+      "character_id": "Male_02",
+      "archetype": "White-Haired Center Character",
+      "rig_type": "R15+",
+      "hair": "bright silver-white thick voluminous messy layered spikes, black hair clip on fringe",
+      "face": "dark grey anime eyes, rectangular black-framed glasses, relaxed slightly sleepy expression",
+      "accessories": ["rectangular black-framed glasses", "black wristband", "silver waist chains", "dark skull-insignia chest badge"],
+      "base_outfit_id": "white_gothic_school_uniform",
+      "voice_profile_id": "voice_male_02_calm_measured"
+    },
+    {
+      "character_id": "Male_03",
+      "archetype": "Black-Haired Streetwear Rebel",
+      "rig_type": "R15+",
+      "hair": "messy jet-black thick layered volume, uneven bangs, spiky sides",
+      "face": "dark sunglasses, confident expression, subtle head tilt",
+      "accessories": ["dark sunglasses", "silver cross pendant", "silver necklace"],
+      "base_outfit_id": "white_oversized_hoodie_gothic",
+      "voice_profile_id": "voice_male_03_confident_relaxed"
+    }
+  ]
+}

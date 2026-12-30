@@ -1,0 +1,34 @@
+{
+  "entries": [
+    {
+      "id": "CL_001",
+      "category": "prop",
+      "summary": "Male_02's silver signet ring is left on the lower cathedral stair.",
+      "introduced_in_scene": "Scene_01",
+      "resolved_in_scene": "Scene_02",
+      "characters": ["Male_02", "Female_02"],
+      "status": "resolved",
+      "notes": "Female_02 carries it in her left hand in Scene_02."
+    },
+    {
+      "id": "CL_002",
+      "category": "time",
+      "summary": "Warm late-afternoon interior shifts to cool moonlit exterior courtyard.",
+      "introduced_in_scene": "Scene_01",
+      "resolved_in_scene": "Scene_03",
+      "characters": ["Male_02", "Female_02"],
+      "status": "resolved",
+      "notes": "Use brief piano decay and courtyard night ambience J-cut to signal elapsed evening."
+    },
+    {
+      "id": "CL_003",
+      "category": "story_thread",
+      "summary": "Male_01 reveals the ring was placed deliberately, contradicting Male_02's excuse.",
+      "introduced_in_scene": "Scene_03",
+      "resolved_in_scene": null,
+      "characters": ["Male_01", "Male_02", "Female_02"],
+      "status": "intentional_cliffhanger",
+      "notes": "Set up for Episode 2."
+    }
+  ]
+}

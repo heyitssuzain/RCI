@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local environment
+.env
+.env.local
+*.key
+*.pem
+
+# Heavy local production & Roblox files
+Production/raw/
+Production/intermediate/
+Production/exports/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/settings.json
